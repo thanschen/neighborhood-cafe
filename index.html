@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>
+        NEIGHBORHOOD CAFÉ | Your Little Corner of Comfort
+    </title>
+    <link href="style.css" rel="stylesheet" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Header section -->
+    <header id="header">
+        <div class="wrap header-inner">
+            <a class="brand" href="#home" id="brand">
+                NEIGHBORHOOD CAFÉ
+                <small>
+                    Your little corner of comfort.
+                </small>
+            </a>
+            <nav aria-label="Main navigation" id="navigation">
+                <a href="#home">
+                    Home
+                </a>
+                <a href="#menu">
+                    Menu
+                </a>
+                <a href="#special">
+                    Specials
+                </a>
+                <a href="#locations">
+                    Locations
+                </a>
+                <a href="#reviews">
+                    Reviews
+                </a>
+                <a href="#coffee-journal">
+                    Coffee Journal
+                </a>
+                <a href="#story">
+                    Our Story
+                </a>
+                <a href="#coffee-equipment">
+                    Coffee Gear
+                </a>
+            </nav>
+            <details class="mobile-more">
+                <summary>
+                    More
+                </summary>
+                <div class="mobile-more-links">
+                    <a href="#special">
+                        Specials
+                    </a>
+                    <a href="#reviews">
+                        Reviews
+                    </a>
+                    <a href="#coffee-journal">
+                        Coffee Journal
+                    </a>
+                    <a href="#coffee-equipment">
+                        Coffee Gear
+                    </a>
+                    <a href="#story">
+                        Our Story
+                    </a>
+                    <a href="#contact">
+                        Contact
+                    </a>
+                </div>
+            </details>
+            <a class="btn" href="#order-summary" id="header-order">
+                Order (
+                <span id="header-count">
+                    0
+                </span>
+                )
+            </a>
+        </div>
+    </header>
+    <main id="main-content">
+        <!-- Home section -->
+        <section class="section hero" id="home">
+            <div class="wrap split">
+                <div id="hero-content">
+                    <p class="eyebrow">
+                        YOUR NEIGHBORHOOD CAFÉ
+                    </p>
+                    <h1>
+                        Good coffee.
+                        <br />
+                        Cozy moments.
+                    </h1>
+                    <p>
+                        Freshly brewed coffee, homemade bites and a little comfort in every visit.
+                    </p>
+                    <a class="btn" href="#menu" id="explore-menu">
+                        View Café Menu
+                    </a>
+                </div>
+                <div id="hero-image">
+                    <!-- Replace src with images/hero-cafe.jpg when your photo is ready. -->
+                    <img alt="Café interior reference photograph" height="850" loading="eager"
+                        src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&amp;fit=crop&amp;w=1200&amp;h=850&amp;q=85"
+                        width="1200" />
+                </div>
+            </div>
+        </section>
+        <!-- Location section -->
+        <section class="location-strip" id="location">
+            <div class="wrap location-inner">
+                <div>
+                    <strong>
+                        Order for same-day pickup
+                    </strong>
+                    <p id="location-message">
+                        Default location: Hayward (demo)
+                    </p>
+                </div>
+                <div>
+                    <label for="pickup-location">
+                        Pickup location:
+                    </label>
+                    <select id="pickup-location">
+                        <option>
+                            Hayward (demo)
+                        </option>
+                        <option>
+                            Castro Valley (demo)
+                        </option>
+                        <option>
+                            San Leandro (demo)
+                        </option>
+                    </select>
+                </div>
+            </div>
+        </section>
+        <div class="wrap content-layout" id="content-layout">
+            <div class="primary-content" id="primary-content">
+                <section class="section" id="menu">
+                    <div class="wrap">
+                        <div class="menu-intro">
+                            <p class="eyebrow">
+                                FRESHLY PREPARED
+                            </p>
+                            <h2>
+                                Our Café Menu
+                            </h2>
+                            <p>
+                                Browse our freshly prepared drinks and bites. Demo ordering for in-store pickup.
+                            </p>
+                        </div>
+                        <p class="note menu-demo-note">
+                            Search, category filters and ordering are design previews; JavaScript will enable them in
+                            the next stage.
+                        </p>
+                        <div class="toolbar">
+                            <label class="search" for="menu-search">
+                                <span aria-hidden="true">
+                                    ⌕
+                                </span>
+                                <input aria-label="Search menu" id="menu-search" placeholder="Search our menu…"
+                                    type="search" />
+                            </label>
+                            <div aria-label="Menu categories" class="tabs" id="menu-categories">
+                                <button aria-pressed="false" class="tab" id="filter-most-popular" type="button">
+                                    Most popular
+                                </button>
+                                <button aria-pressed="true" class="tab active" id="filter-all" type="button">
+                                    All
+                                </button>
+                                <button aria-pressed="false" class="tab" id="filter-coffee" type="button">
+                                    Coffee
+                                </button>
+                                <button aria-pressed="false" class="tab" id="filter-tea" type="button">
+                                    Tea &amp; Matcha
+                                </button>
+                                <button aria-pressed="false" class="tab" id="filter-bakery" type="button">
+                                    Bakery
+                                </button>
+                                <button aria-pressed="false" class="tab" id="filter-meals" type="button">
+                                    Meals
+                                </button>
+                            </div>
+                        </div>
+                        <section class="section sage" id="special">
+                            <div class="wrap split">
+                                <div>
+                                    <!-- Replace src with images/morning-special.jpg when your photo is ready. -->
+                                    <img alt="Fresh bakery pastries" height="650" loading="lazy"
+                                        src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&amp;fit=crop&amp;w=1000&amp;h=650&amp;q=85"
+                                        width="1000" />
+                                </div>
+                                <div>
+                                    <p class="eyebrow">
+                                        TODAY'S SPECIAL
+                                    </p>
+                                    <h2>
+                                        A little morning magic.
+                                    </h2>
+                                    <p>
+                                        Maple Oat Latte + Honey Croissant ·
+                                        <strong>
+                                            $9.00
+                                        </strong>
+                                    </p>
+                                    <p class="note">
+                                        Sample promotional pairing.
+                                    </p>
+                                    <button class="btn" id="order-special" type="button">
+                                        Add special
+                                    </button>
+                                </div>
+                            </div>
+                        </section>
+                        <h2 id="menu-heading">
+                            All menu items
+                        </h2>
+                        <div class="menu-list" id="menu-list">
+                            <article class="menu-item" data-category="Coffee" data-popular="true" data-price="550"
+                                id="item-maple">
+                                <div class="item-text">
+                                    <h3>
+                                        Maple Oat Latte
+                                    </h3>
+                                    <p>
+                                        Rich espresso, creamy oat milk and maple sweetness.
+                                    </p>
+                                    <p class="availability" id="availability-maple">
+                                        Available
+                                    </p>
+                                    <div class="item-bottom">
+                                        <strong>
+                                            $5.50
+                                        </strong>
+                                        <button class="add" id="order-maple" type="button">
+                                            + Add
+                                        </button>
+                                    </div>
+                                </div>
+                                <!-- Replace src with images/maple-oat-latte.jpg when your photo is ready. -->
+                                <img alt="Maple Oat Latte reference photograph" height="400" loading="lazy"
+                                    src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=85"
+                                    width="400" />
+                            </article>
+                            <article class="menu-item" data-category="Coffee" data-popular="true" data-price="575"
+                                id="item-iced">
+                                <div class="item-text">
+                                    <h3>
+                                        Vanilla Iced Latte
+                                    </h3>
+                                    <p>
+                                        Chilled espresso with milk, vanilla and ice.
+                                    </p>
+                                    <p class="availability" id="availability-iced">
+                                        Available
+                                    </p>
+                                    <div class="item-bottom">
+                                        <strong>
+                                            $5.75
+                                        </strong>
+                                        <button class="add" id="order-iced" type="button">
+                                            + Add
+                                        </button>
+                                    </div>
+                                </div>
+                                <!-- Replace src with images/vanilla-iced-latte.jpg when your photo is ready. -->
+                                <img alt="Vanilla Iced Latte reference photograph" height="400" loading="lazy"
+                                    src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=85"
+                                    width="400" />
+                            </article>
+                            <article class="menu-item" data-category="Bakery" data-popular="true" data-price="450"
+                                id="item-croissant">
+                                <div class="item-text">
+                                    <h3>
+                                        Honey Croissant
+                                    </h3>
+                                    <p>
+                                        Golden, flaky butter pastry with a touch of honey.
+                                    </p>
+                                    <p class="availability" id="availability-croissant">
+                                        Available
+                                    </p>
+                                    <div class="item-bottom">
+                                        <strong>
+                                            $4.50
+                                        </strong>
+                                        <button class="add" id="order-croissant" type="button">
+                                            + Add
+                                        </button>
+                                    </div>
+                                </div>
+                                <!-- Replace src with images/honey-croissant.jpg when your photo is ready. -->
+                                <img alt="Honey Croissant reference photograph" height="400" loading="lazy"
+                                    src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=85"
+                                    width="400" />
+                            </article>
+                            <article class="menu-item" data-category="Meals" data-popular="true" data-price="895"
+                                id="item-toast">
+                                <div class="item-text">
+                                    <h3>
+                                        Garden Breakfast Toast
+                                    </h3>
+                                    <p>
+                                        Toasted sourdough with avocado and seasonal toppings.
+                                    </p>
+                                    <p class="availability sold-out" id="availability-toast">
+                                        Sold out
+                                    </p>
+                                    <div class="item-bottom">
+                                        <strong>
+                                            $8.95
+                                        </strong>
+                                        <button class="add" disabled="" id="order-toast" type="button">
+                                            Sold out
+                                        </button>
+                                    </div>
+                                </div>
+                                <!-- Replace src with images/garden-toast.jpg when your photo is ready. -->
+                                <img alt="Garden Breakfast Toast reference photograph" height="400" loading="lazy"
+                                    src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=85"
+                                    width="400" />
+                            </article>
+                            <article class="menu-item" data-category="Tea &amp; Matcha" data-popular="false"
+                                data-price="600" id="item-matcha">
+                                <div class="item-text">
+                                    <h3>
+                                        Garden Matcha
+                                    </h3>
+                                    <p>
+                                        Creamy green tea with a gentle touch of vanilla.
+                                    </p>
+                                    <p class="availability" id="availability-matcha">
+                                        Available
+                                    </p>
+                                    <div class="item-bottom">
+                                        <strong>
+                                            $6.00
+                                        </strong>
+                                        <button class="add" id="order-matcha" type="button">
+                                            + Add
+                                        </button>
+                                    </div>
+                                </div>
+                                <!-- Replace src with images/garden-matcha.jpg when your photo is ready. -->
+                                <img alt="Garden Matcha reference photograph" height="400" loading="lazy"
+                                    src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=85"
+                                    width="400" />
+                            </article>
+                            <article class="menu-item" data-category="Bakery" data-popular="false" data-price="375"
+                                id="item-muffin">
+                                <div class="item-text">
+                                    <h3>
+                                        Blueberry Lemon Muffin
+                                    </h3>
+                                    <p>
+                                        A tender muffin with blueberries and lemon zest.
+                                    </p>
+                                    <p class="availability" id="availability-muffin">
+                                        Available
+                                    </p>
+                                    <div class="item-bottom">
+                                        <strong>
+                                            $3.75
+                                        </strong>
+                                        <button class="add" id="order-muffin" type="button">
+                                            + Add
+                                        </button>
+                                    </div>
+                                </div>
+                                <!-- Replace src with images/blueberry-muffin.jpg when your photo is ready. -->
+                                <img alt="Blueberry Lemon Muffin reference photograph" height="400" loading="lazy"
+                                    src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&amp;fit=crop&amp;w=400&amp;h=400&amp;q=85"
+                                    width="400" />
+                            </article>
+                        </div>
+                        <p hidden="" id="no-results">
+                            No menu items match your search. Try another word or category.
+                        </p>
+                        <div class="order-bar" id="order-summary">
+                            <div>
+                                <strong>
+                                    Your order ·
+                                    <span id="order-count">
+                                        0
+                                    </span>
+                                    items
+                                </strong>
+                                <p id="order-message" role="status">
+                                    Ordering, search and filters will be enabled in the JavaScript stage.
+                                </p>
+                            </div>
+                            <strong id="order-total">
+                                $0.00
+                            </strong>
+                            <button id="clear-order" type="button">
+                                Clear order
+                            </button>
+                        </div>
+                    </div>
+                </section>
+                <section class="section reviews" id="reviews">
+                    <div class="wrap">
+                        <p class="eyebrow">
+                            A LITTLE LOVE FROM OUR NEIGHBORHOOD
+                        </p>
+                        <h2>
+                            What our customers say
+                        </h2>
+                        <p class="note">
+                            Illustrative ratings and fictional reviews for this classroom project.
+                        </p>
+                        <div class="rating-overview" id="rating-overview">
+                            <div class="rating-score">
+                                <strong id="average-rating">
+                                    4.7
+                                </strong>
+                                <span>
+                                    / 5
+                                </span>
+                                <p aria-label="Illustrative average rating: 4.7 out of 5 stars" class="review-stars">
+                                    ★★★★★
+                                </p>
+                                <p id="review-count">
+                                    Based on 3 sample reviews
+                                </p>
+                            </div>
+                            <div class="rating-breakdown" id="rating-breakdown">
+                                <h3>
+                                    Customer satisfaction
+                                </h3>
+                                <p>
+                                    <span>
+                                        5 stars
+                                    </span>
+                                    <strong>
+                                        2 reviews
+                                    </strong>
+                                </p>
+                                <p>
+                                    <span>
+                                        4 stars
+                                    </span>
+                                    <strong>
+                                        1 review
+                                    </strong>
+                                </p>
+                                <p>
+                                    <span>
+                                        1–3 stars
+                                    </span>
+                                    <strong>
+                                        0 reviews
+                                    </strong>
+                                </p>
+                            </div>
+                        </div>
+                        <details class="review-disclosure">
+                            <summary>
+                                Read all 3 sample reviews
+                            </summary>
+                            <div class="review-list" id="review-list">
+                                <article class="review-card" id="review-coffee">
+                                    <p aria-label="5 out of 5 stars" class="review-stars">
+                                        ★★★★★
+                                    </p>
+                                    <h3>
+                                        My new favorite coffee stop
+                                    </h3>
+                                    <p>
+                                        The maple oat latte was delicious, and the cozy atmosphere made my morning.
+                                    </p>
+                                    <p class="review-author">
+                                        Alex M. · Sample customer
+                                    </p>
+                                </article>
+                                <article class="review-card" id="review-bakery">
+                                    <p aria-label="5 out of 5 stars" class="review-stars">
+                                        ★★★★★
+                                    </p>
+                                    <h3>
+                                        Fresh pastries and friendly service
+                                    </h3>
+                                    <p>
+                                        The croissant was wonderfully flaky. A lovely spot to catch up with friends.
+                                    </p>
+                                    <p class="review-author">
+                                        Jamie L. · Sample customer
+                                    </p>
+                                </article>
+                                <article class="review-card" id="review-pickup">
+                                    <p aria-label="4 out of 5 stars" class="review-stars">
+                                        ★★★★☆
+                                    </p>
+                                    <h3>
+                                        Easy pickup experience
+                                    </h3>
+                                    <p>
+                                        I enjoyed the iced latte. A few more breakfast choices would make it even
+                                        better.
+                                    </p>
+                                    <p class="review-author">
+                                        Taylor R. · Sample customer
+                                    </p>
+                                </article>
+                            </div>
+                        </details>
+                        <div class="feedback-preview" id="feedback-preview">
+                            <h3>
+                                How was your café experience?
+                            </h3>
+                            <p>
+                                Choose a rating (coming in the JavaScript stage).
+                            </p>
+                            <div aria-label="Rating controls, not yet active" class="rating-buttons" id="rating-buttons"
+                                role="group">
+                                <button aria-label="1 star" disabled="" id="rate-1" type="button">
+                                    ☆
+                                </button>
+                                <button aria-label="2 stars" disabled="" id="rate-2" type="button">
+                                    ☆
+                                </button>
+                                <button aria-label="3 stars" disabled="" id="rate-3" type="button">
+                                    ☆
+                                </button>
+                                <button aria-label="4 stars" disabled="" id="rate-4" type="button">
+                                    ☆
+                                </button>
+                                <button aria-label="5 stars" disabled="" id="rate-5" type="button">
+                                    ☆
+                                </button>
+                            </div>
+                            <p class="note" id="rating-message">
+                                Preview only — feedback is not collected yet.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <aside aria-label="Coffee articles and equipment" class="coffee-sidebar" id="coffee-sidebar">
+                <section class="section coffee-journal" id="coffee-journal">
+                    <div class="wrap">
+                        <details class="sidebar-disclosure" open="">
+                            <summary>
+                                Coffee Journal · 3 articles
+                            </summary>
+                            <p class="eyebrow">
+                                A LITTLE SOMETHING TO READ WITH YOUR COFFEE
+                            </p>
+                            <h2>
+                                Popular Coffee Topics
+                            </h2>
+                            <p class="journal-intro">
+                                Explore our curated collection of free-to-read coffee guides and articles.
+                            </p>
+                            <div class="journal-columns" id="journal-columns">
+                                <article class="journal-post" id="post-brewing">
+                                    <p class="eyebrow">
+                                        BREWING GUIDE
+                                    </p>
+                                    <h3>
+                                        Find your favorite brewing method
+                                    </h3>
+                                    <p>
+                                        Explore espresso, pour-over, French press and other ways to make coffee at home.
+                                    </p>
+                                    <p class="journal-source">
+                                        Source: National Coffee Association
+                                    </p>
+                                    <a class="journal-link" href="https://www.aboutcoffee.org/brewing/"
+                                        id="read-brewing" rel="noopener noreferrer" target="_blank">
+                                        Read free article (new tab) →
+                                    </a>
+                                </article>
+                                <article class="journal-post" id="post-freshness">
+                                    <p class="eyebrow">
+                                        COFFEE KNOWLEDGE
+                                    </p>
+                                    <h3>
+                                        What makes coffee fresh?
+                                    </h3>
+                                    <p>
+                                        Learn how roasting and the changes that follow influence the freshness of your
+                                        beans.
+                                    </p>
+                                    <p class="journal-source">
+                                        Source: Specialty Coffee Association
+                                    </p>
+                                    <a class="journal-link"
+                                        href="https://sca.coffee/sca-news/coffee-decoded-9-fresh-coffee"
+                                        id="read-freshness" rel="noopener noreferrer" target="_blank">
+                                        Read free article (new tab) →
+                                    </a>
+                                </article>
+                                <article class="journal-post" id="post-health">
+                                    <p class="eyebrow">
+                                        COFFEE &amp; WELLNESS
+                                    </p>
+                                    <h3>
+                                        Coffee and your health
+                                    </h3>
+                                    <p>
+                                        Explore research on coffee, caffeine and their place in a balanced diet.
+                                    </p>
+                                    <p class="journal-source">
+                                        Source: Harvard T.H. Chan School of Public Health
+                                    </p>
+                                    <a class="journal-link"
+                                        href="https://nutritionsource.hsph.harvard.edu/food-features/coffee/"
+                                        id="read-health" rel="noopener noreferrer" target="_blank">
+                                        Read free article (new tab) →
+                                    </a>
+                                </article>
+                            </div>
+                            <p class="journal-note">
+                                Editor's selections, not a measured popularity ranking. Full articles remain on their
+                                publishers' websites.
+                            </p>
+                        </details>
+                    </div>
+                </section>
+                <section class="section coffee-equipment" id="coffee-equipment">
+                    <div class="wrap">
+                        <details class="sidebar-disclosure" open="">
+                            <summary>
+                                Coffee Gear · 3 recommendations
+                            </summary>
+                            <p class="eyebrow">
+                                BRING THE CAFÉ EXPERIENCE HOME
+                            </p>
+                            <h2>
+                                Coffee Makers &amp; Equipment
+                            </h2>
+                            <p class="gear-intro">
+                                Explore three ways to brew your favourite coffee at home.
+                                Equipment thumbnails are illustrative, not exact product photos.
+                            </p>
+                            <div class="gear-columns" id="gear-columns">
+                                <article class="gear-post" id="gear-espresso">
+                                    <div class="gear-heading">
+                                        <div class="gear-heading-text">
+                                            <p class="eyebrow">
+                                                ESPRESSO MACHINE
+                                            </p>
+                                            <h3>
+                                                Breville Barista Express
+                                            </h3>
+                                        </div>
+                                        <img alt="Espresso machine illustration" class="gear-thumbnail" height="72"
+                                            loading="lazy" src="images/gear-espresso.svg" width="72" />
+                                    </div>
+                                    <p>
+                                        Make espresso and milk-based drinks at home with an integrated grinder and steam
+                                        wand.
+                                    </p>
+                                    <p class="gear-note">
+                                        Check the official store for current price and availability.
+                                    </p>
+                                    <a class="btn gear-link"
+                                        href="https://www.breville.com/en-us/product/bes870?sku=BES870BSXL+"
+                                        id="buy-espresso" rel="noopener noreferrer" target="_blank">
+                                        View &amp; Buy
+                                    </a>
+                                </article>
+                                <article class="gear-post" id="gear-drip">
+                                    <div class="gear-heading">
+                                        <div class="gear-heading-text">
+                                            <p class="eyebrow">
+                                                DRIP COFFEE MAKER
+                                            </p>
+                                            <h3>
+                                                Moccamaster KBGV
+                                            </h3>
+                                        </div>
+                                        <img alt="Automatic drip coffee maker illustration" class="gear-thumbnail"
+                                            height="72" loading="lazy" src="images/gear-drip.svg" width="72" />
+                                    </div>
+                                    <p>
+                                        An automatic filter coffee brewer for everyday cups or a shared pot.
+                                    </p>
+                                    <p class="gear-note">
+                                        Check the official store for current price and availability.
+                                    </p>
+                                    <a class="btn gear-link" href="https://us.moccamaster.com/products/kbgv"
+                                        id="buy-drip" rel="noopener noreferrer" target="_blank">
+                                        View &amp; Buy
+                                    </a>
+                                </article>
+                                <article class="gear-post" id="gear-manual">
+                                    <div class="gear-heading">
+                                        <div class="gear-heading-text">
+                                            <p class="eyebrow">
+                                                MANUAL COFFEE MAKER
+                                            </p>
+                                            <h3>
+                                                AeroPress Original
+                                            </h3>
+                                        </div>
+                                        <img alt="Manual press coffee brewer illustration" class="gear-thumbnail"
+                                            height="72" loading="lazy" src="images/gear-manual.svg" width="72" />
+                                    </div>
+                                    <p>
+                                        A compact manual brewer for single servings at home or while traveling.
+                                    </p>
+                                    <p class="gear-note">
+                                        Check the official store for current price and availability.
+                                    </p>
+                                    <a class="btn gear-link"
+                                        href="https://aeropress.com/products/aeropress-coffee-maker" id="buy-manual"
+                                        rel="noopener noreferrer" target="_blank">
+                                        View &amp; Buy
+                                    </a>
+                                </article>
+                            </div>
+                            <p class="gear-disclosure">
+                                Editorial product suggestions, not sponsored or affiliate links. Purchases take place on
+                                the manufacturer's website, not at NEIGHBORHOOD CAFÉ.
+                            </p>
+                        </details>
+                    </div>
+                </section>
+            </aside>
+        </div>
+        <!-- Special section -->
+        <!-- Menu section -->
+        <!-- Story section -->
+        <section class="section sage story" id="story">
+            <div class="wrap split">
+                <div>
+                    <!-- Replace src with images/coffee-story.jpg when your photo is ready. -->
+                    <img alt="Coffee preparation reference photograph" height="650" loading="lazy"
+                        src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&amp;fit=crop&amp;w=1000&amp;h=650&amp;q=85"
+                        width="1000" />
+                </div>
+                <div>
+                    <p class="eyebrow">
+                        OUR STORY
+                    </p>
+                    <h2>
+                        From bean to cup.
+                    </h2>
+                    <p>
+                        A welcoming space to slow down, enjoy thoughtfully brewed coffee and connect with friends.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- Customer satisfaction: fictional examples, not actual customer reviews -->
+        <!-- Locations section -->
+        <!-- Coffee Journal: original summaries linking to free-to-read external resources -->
+        <!-- Coffee equipment: external shopping links -->
+        <section class="section locations" id="locations">
+            <div class="wrap">
+                <p class="eyebrow">
+                    YOUR LOCAL COFFEE STOP
+                </p>
+                <h2>
+                    Find your Neighborhood Café
+                </h2>
+                <p class="location-note">
+                    Three fictional pickup locations for our classroom project.
+                </p>
+                <div class="branch-list" id="branch-list">
+                    <div class="branch" id="branch-hayward">
+                        <h3>
+                            Hayward Café
+                        </h3>
+                        <p>
+                            Hayward, California
+                        </p>
+                        <p>
+                            Mon–Fri: 7 AM–6 PM
+                            <br />
+                            Sat–Sun: 8 AM–5 PM
+                        </p>
+                        <a class="branch-link" href="#location">
+                            Pickup location ↑
+                        </a>
+                    </div>
+                    <div class="branch" id="branch-castro-valley">
+                        <h3>
+                            Castro Valley Café
+                        </h3>
+                        <p>
+                            Castro Valley, California
+                        </p>
+                        <p>
+                            Mon–Fri: 7 AM–6 PM
+                            <br />
+                            Sat–Sun: 8 AM–5 PM
+                        </p>
+                        <a class="branch-link" href="#location">
+                            Pickup location ↑
+                        </a>
+                    </div>
+                    <div class="branch" id="branch-san-leandro">
+                        <h3>
+                            San Leandro Café
+                        </h3>
+                        <p>
+                            San Leandro, California
+                        </p>
+                        <p>
+                            Mon–Fri: 7 AM–6 PM
+                            <br />
+                            Sat–Sun: 8 AM–5 PM
+                        </p>
+                        <a class="branch-link" href="#location">
+                            Pickup location ↑
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Contact section -->
+    <footer id="contact">
+        <div class="wrap footer-inner">
+            <div>
+                <strong>
+                    NEIGHBORHOOD CAFÉ
+                </strong>
+                <p>
+                    Good coffee. Cozy moments.
+                </p>
+                <small>
+                    Classroom demo · No real orders or locations
+                </small>
+            </div>
+            <div>
+                <strong>
+                    Visit us
+                </strong>
+                <p>
+                    Sample hours: Mon–Fri 7 AM–6 PM
+                    <br />
+                    Sat–Sun 8 AM–5 PM
+                </p>
+                <a href="mailto:hello@neighborhoodcafe.example">
+                    hello@neighborhoodcafe.example
+                </a>
+            </div>
+            <a href="#home">
+                Back to top ↑
+            </a>
+        </div>
+    </footer>
+    <nav aria-label="Mobile quick navigation" class="mobile-navigation" id="mobile-navigation">
+        <a href="#home">
+            <span aria-hidden="true">
+                ⌂
+            </span>
+            Home
+        </a>
+        <a href="#menu">
+            <span aria-hidden="true">
+                ☕
+            </span>
+            Menu
+        </a>
+        <a href="#location">
+            <span aria-hidden="true">
+                ⌖
+            </span>
+            Locations
+        </a>
+        <a href="#order-summary">
+            <span aria-hidden="true">
+                ▣
+            </span>
+            Order
+        </a>
+    </nav>
+</body>
+
+</html>
