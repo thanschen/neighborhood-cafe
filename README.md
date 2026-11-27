@@ -161,4 +161,4 @@ This is a classroom demonstration, not an operating café. Locations, hours, pri
 - DOM methods update order quantities, totals, notifications and satisfaction ratings.
 - The project is front-end only and can be demonstrated directly in a browser.
 
-For submission, include browser screenshots of desktop and mobile layouts and interactive states (search, order alert, order details and rating). Screenshots of the final portal are not included in this package.
+
