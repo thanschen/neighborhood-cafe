@@ -7,7 +7,6 @@ Good coffee. Cozy moments.
 A mobile-friendly, fictional neighborhood café portal built from scratch with HTML5, CSS3 and vanilla JavaScript. Customers can browse food and drinks, search the menu, choose a pickup location, manage a demo order and provide a satisfaction rating. Coffee articles and equipment recommendations complement the café experience without distracting from the menu.
 
 
-
 No npm installation, API key, database or backend is required. Internet access is needed for external photographs and destination links.
 
 ## Project structure
