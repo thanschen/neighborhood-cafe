@@ -155,6 +155,7 @@ This is a classroom demonstration, not an operating café. Locations, hours, pri
 - The project is front-end only and can be demonstrated directly in a browser.
 
 
+
 ## Website Screenshots
 
 ### 1. Neighborhood Cafe Website 
