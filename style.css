@@ -1089,3 +1089,19 @@ footer a,
         margin-left: auto;
     }
 }
+
+/* V3.8 — Search button beside the existing search input */
+.search-form {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+}
+
+.search-form .search {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.search-button {
+    flex: 0 0 auto;
+}

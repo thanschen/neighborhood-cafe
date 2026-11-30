@@ -1,4 +1,4 @@
-// NEIGHBORHOOD CAFÉ V3.7 — browser-only JavaScript
+// NEIGHBORHOOD CAFÉ V3.8 — browser-only JavaScript
 // 1. DOM references: unique IDs and CSS query selectors.
 const byId = (id) => document.getElementById(id);
 const searchInput = byId('menu-search');
@@ -48,7 +48,12 @@ function selectCategory(button) {
     console.log('[Category]', button.id, selectedCategory);
     searchMenu();
 }
+// Keep live search; the form also supports the Search button and Enter.
 searchInput.addEventListener('input', searchMenu);
+byId('menu-search-form').addEventListener('submit', (event) => {
+    event.preventDefault(); // Keep the current page and order data.
+    searchMenu();
+});
 categoryButtons.forEach((button) => button.addEventListener('click', () => selectCategory(button)));
 
 // 3. Pickup location selection.

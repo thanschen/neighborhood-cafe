@@ -158,13 +158,16 @@
                             the next stage.
                         </p>
                         <div class="toolbar">
-                            <label class="search" for="menu-search">
-                                <span aria-hidden="true">
-                                    ⌕
-                                </span>
-                                <input aria-label="Search menu" id="menu-search" placeholder="Search our menu…"
-                                    type="search" />
-                            </label>
+                            <form class="search-form" id="menu-search-form" role="search">
+                                <label class="search" for="menu-search">
+                                    <span aria-hidden="true">
+                                        ⌕
+                                    </span>
+                                    <input aria-label="Search menu" id="menu-search" placeholder="Search our menu…"
+                                        type="search" />
+                                </label>
+                                <button class="btn search-button" id="menu-search-button" type="submit">Search</button>
+                            </form>
                             <div aria-label="Menu categories" class="tabs" id="menu-categories">
                                 <button aria-pressed="false" class="tab" id="filter-most-popular" type="button">
                                     Most popular

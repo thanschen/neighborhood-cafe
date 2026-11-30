@@ -6,13 +6,7 @@ Good coffee. Cozy moments.
 
 A mobile-friendly, fictional neighborhood café portal built from scratch with HTML5, CSS3 and vanilla JavaScript. Customers can browse food and drinks, search the menu, choose a pickup location, manage a demo order and provide a satisfaction rating. Coffee articles and equipment recommendations complement the café experience without distracting from the menu.
 
-## Getting started
 
-1. Extract the complete ZIP archive into a folder on your computer.
-2. Open that folder in Visual Studio Code (File → Open Folder).
-3. Open `index.html` with the Live Server extension, or double-click it to open in a browser.
-4. Keep `style.css`, `script.js` and the `images` folder beside `index.html`.
-5. Press F12 or Ctrl+Shift+J in Chrome or Edge to view the developer console.
 
 No npm installation, API key, database or backend is required. Internet access is needed for external photographs and destination links.
 
