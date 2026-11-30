@@ -155,3 +155,43 @@ This is a classroom demonstration, not an operating café. Locations, hours, pri
 - The project is front-end only and can be demonstrated directly in a browser.
 
 
+## Website Screenshots
+
+### 1. Neighborhood Cafe Website 
+
+![Neighborhood-Cafe Homepage](images/neighborhood-cafe-home.png)
+
+### 2. Menu Items
+
+![Neighborhood-Cafe Menu Items](images/neighborhood-cafe_menu_items.png)
+
+### 3. Menu Items Interaction
+
+![Neighborhood-Cafe Menu Items](images/neighborhood-cafe_add_menu_item.png)
+
+### 4. Menu Search Functionality
+
+![Neighborhood-Cafe Search Results](images/neighborhood-cafe_search_functionaliity.png)
+
+### 5. Welcome Messages
+
+![Neighborhood-Cafe Availability](images/neighborhood-cafe_greeting.png)
+
+### 6. Availability Messages
+
+![Neighborhood-Cafe Availability](images/neighborhood-cafe_availability.png)
+
+### 7. Locations
+
+![Neighborhood-Cafe Locations](images/neighborhood-cafe_locations.png)
+
+### 8. Ratings
+
+![Neighborhood-Cafe Ratings](images/neighborhood-cafe_ratings.png)
+
+### 9. Console Logs
+
+![Neighborhood-Cafe Console Logs](images/neighborhood-cafe_console_logs.png)
+
+
+
