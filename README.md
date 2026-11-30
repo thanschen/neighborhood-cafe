@@ -159,7 +159,7 @@ This is a classroom demonstration, not an operating café. Locations, hours, pri
 
 ### 1. Neighborhood Cafe Website 
 
-![Neighborhood-Cafe Homepage](images/neighborhood-cafe-home.png)
+![Neighborhood-Cafe Homepage](images/neighborhood-cafe_add_home.png)
 
 ### 2. Menu Items
 
